@@ -1,0 +1,35 @@
+{
+  "identifier": "com.nexion.official.todo-tracker",
+  "name": "TODO Tracker",
+  "version": "1.0.0",
+  "description": "Scan project for TODO, FIXME, HACK, and NOTE comments — view results in a sidebar panel grouped by priority.",
+  "author": "Nexion",
+  "main": "main.js",
+  "icon": "icon.png",
+  "activationEvents": [
+    "onStartup"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "todo.refresh",
+        "title": "TODOs: Refresh"
+      },
+      {
+        "id": "todo.summary",
+        "title": "TODOs: Show Summary"
+      }
+    ],
+    "sidebarPanels": [
+      {
+        "id": "todo.panel",
+        "title": "TODOs",
+        "icon": "checklist"
+      }
+    ]
+  },
+  "permissions": [
+    "process.spawn",
+    "filesystem.read"
+  ]
+}
