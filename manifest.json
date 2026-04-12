@@ -24,7 +24,8 @@
       {
         "id": "todo.panel",
         "title": "TODOs",
-        "icon": "checklist"
+        "icon": "checklist",
+        "scope": "project"
       }
     ]
   },
